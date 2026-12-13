@@ -1,7 +1,7 @@
 from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes
 
-TOKEN = 9020730697:AAFmrce9Pz1dKtNT27IaFOsEKK3rlYlAem8
+from config import TOKEN
 
 
 
